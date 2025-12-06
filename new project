@@ -1,0 +1,17 @@
+from tkinter import * 
+import webbrowser  
+def myfunction(): 
+    link = mytext.get() 
+    webbrowser.open(link) 
+myframe = Tk() 
+myframe.title("Web Browser") 
+mylabel = Label(myframe, text="Web Browser", font="Tahoma 30 
+bold") 
+mylabel.pack(pady=30) 
+mytext = Entry(myframe, width=50) # single-line input box 
+mytext.pack(pady=10) 
+mybutton = Button(myframe, text="GO TO Link", fg="blue", 
+bg="yellow", font="Helvetica 10 bold", padx=10, pady=3, 
+command=myfunction) 
+mybutton.pack() 
+myframe.mainloop()
